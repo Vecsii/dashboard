@@ -1,0 +1,6 @@
+﻿Modell;R²;RMSE;MAE;MAPE (%);Paraméterek;Típus;Interpretálható
+Lineáris regresszió (OLS);0.797;6464,46;6408,02;27,91;4;Statisztikai;Igen
+Polinomiális regresszió (fok=2);0.9166;2214,73;2077,76;8,97;10;Statisztikai;Részben
+Polinomiális regresszió (fok=3);0.9348;2658,83;2512,33;10,85;20;Statisztikai;Nehezen
+ARIMA(2,1,0);–;1711,95;1482,96;6,35;3;Idősor;Igen
+LSTM (2 réteg, 64 neuron);–;1899,07;1847,55;8,02;51265;Neurális háló;Nem
